@@ -1,0 +1,97 @@
+.app { width: min(880px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 72px; }
+.top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+.brand { display: flex; gap: 12px; align-items: center; }
+.mark { width: 48px; height: 48px; flex: none; }
+h1 { margin: 0; font-family: Palatino, Iowan Old Style, Times New Roman, serif; font-size: 1.9rem; font-weight: 650; letter-spacing: -0.03em; }
+.tag { margin: 2px 0 0; color: var(--muted); font-size: 0.98rem; }
+.tools { display: flex; gap: 8px; flex-wrap: wrap; position: relative; z-index: 20; }
+.ghost, .tiny, .solid { background: transparent; color: var(--text); border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; font-size: 0.86rem; }
+.ghost:hover, .tiny:hover { background: var(--paper); }
+.ghost.danger, .tiny.danger { color: var(--danger); }
+.ghost.warn, .tiny.warn { color: var(--danger); border-color: rgba(224, 112, 112, 0.45); background: rgba(224, 112, 112, 0.12); }
+.ghost:disabled, .tiny:disabled, .solid:disabled { opacity: 0.4; cursor: not-allowed; }
+.solid { background: var(--gold); border-color: var(--gold); color: #1a140c; font-weight: 650; }
+.solid:hover:not(:disabled) { filter: brightness(1.05); }
+.tiny { padding: 4px 10px; font-size: 0.74rem; }
+.tiny.solid { padding: 5px 12px; }
+.blurb { margin: 14px 0 0; color: var(--muted); font-size: 0.92rem; max-width: 52rem; }
+.empty { margin: 0; color: var(--muted); font-size: 0.92rem; }
+.notice { margin: 14px 0 0; padding: 10px 14px; border-radius: 12px; border: 1px solid rgba(224, 176, 74, 0.4); background: var(--gold-dim); color: var(--gold); font-size: 0.92rem; }
+.notice.ok { border-color: rgba(110, 207, 138, 0.35); background: rgba(110, 207, 138, 0.1); color: var(--leaf); }
+.kicker { text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.72rem; color: var(--gold); margin: 0 0 10px; }
+.counts { list-style: none; margin: 16px 0 0; padding: 0; display: flex; gap: 8px; flex-wrap: wrap; }
+.counts li { padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); font-size: 0.82rem; color: var(--muted); }
+.counts strong { font-variant-numeric: tabular-nums; margin-right: 4px; color: var(--text); }
+.counts .ok { color: var(--leaf); border-color: rgba(110, 207, 138, 0.28); }
+.counts .soon { color: var(--gold); border-color: rgba(224, 176, 74, 0.4); }
+.counts .expired { color: var(--coral); border-color: rgba(232, 138, 90, 0.35); }
+.composer { margin-top: 18px; padding: 16px; background: var(--paper); border: 1px solid var(--line); border-radius: 16px; }
+.composer-grid { display: grid; grid-template-columns: 1.4fr 1fr 0.8fr 1fr; gap: 8px; align-items: end; }
+.composer-grid .wide { grid-column: 1 / -1; }
+.composer-grid label, .draft label { display: grid; gap: 4px; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+input[type='text'], input[type='search'], input[type='number'], input[type='date'], select, textarea {
+  width: 100%;
+  min-width: 0;
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 9px 12px;
+  font-size: 1rem;
+  color: var(--text);
+}
+textarea { min-height: 72px; resize: vertical; }
+select { appearance: none; }
+.section { margin-top: 28px; }
+.section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.section-head .kicker { margin: 0; }
+.hint { margin: 0; color: var(--muted); font-size: 0.8rem; }
+.list { display: grid; gap: 10px; }
+.card { display: grid; grid-template-columns: 1fr auto; gap: 12px 16px; align-items: start; padding: 14px 16px; background: var(--paper); border: 1px solid var(--line); border-radius: 16px; border-left-width: 4px; }
+.card.ok { border-left-color: var(--leaf); }
+.card.soon { border-left-color: var(--gold); }
+.card.expired { border-left-color: var(--coral); }
+.card.unknown { border-left-color: var(--line); }
+.card.claimed { opacity: 0.86; }
+.card-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.card-head h2 { margin: 0; font-size: 1.08rem; font-weight: 650; }
+.badge { font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); font-weight: 700; }
+.badge.ok { color: #0c1610; background: var(--leaf); border-color: var(--leaf); }
+.badge.soon { color: #1a140c; background: var(--gold); border-color: var(--gold); }
+.badge.expired { color: #1a100c; background: var(--coral); border-color: var(--coral); }
+.badge.unknown { color: var(--muted); }
+.badge.claimed { color: var(--cream); border-color: rgba(216, 193, 154, 0.4); }
+.days { margin: 8px 0 0; font-family: Palatino, Iowan Old Style, Times New Roman, serif; font-size: 1.12rem; letter-spacing: -0.02em; }
+.meta { margin: 6px 0 0; color: var(--muted); font-size: 0.84rem; display: flex; gap: 12px; flex-wrap: wrap; }
+.note { margin: 8px 0 0; color: var(--muted); font-size: 0.86rem; }
+.note strong { color: var(--text); font-weight: 600; }
+.draft { margin-top: 12px; display: grid; gap: 8px; max-width: 34rem; }
+.card-actions { display: flex; gap: 8px; align-items: center; justify-content: flex-end; flex-wrap: wrap; }
+.empty-bar {
+  display: block;
+  width: 100%;
+  min-height: 56px;
+  margin: 14px 0 0;
+  border-radius: 12px;
+  border: 1px solid rgba(224, 112, 112, 0.45);
+  background: rgba(224, 112, 112, 0.16);
+  color: var(--danger);
+  font-size: 1.05rem;
+  font-weight: 650;
+  cursor: pointer;
+  position: relative;
+  z-index: 50;
+}
+.empty-bar.sample {
+  border-color: rgba(224, 176, 74, 0.45);
+  background: rgba(224, 176, 74, 0.14);
+  color: var(--gold);
+}
+.foot { margin-top: 22px; color: var(--muted); font-size: 0.8rem; }
+button:focus, input:focus, select:focus, textarea:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px var(--focus-ring); }
+
+@media (max-width: 760px) {
+  .composer-grid { grid-template-columns: 1fr 1fr; }
+  .composer-grid .wide { grid-column: 1 / -1; }
+  .composer-grid .solid { grid-column: 1 / -1; }
+  .card { grid-template-columns: 1fr; }
+}

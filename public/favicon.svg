@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="8" fill="#14100b"/>
+  <rect x="4.1" y="6.2" width="15.4" height="19.8" rx="1.7" fill="#d8c19a"/>
+  <path d="M4.1 8.15h15.4" stroke="#14100b" stroke-opacity=".2"/>
+  <circle cx="5.55" cy="7.2" r=".42" fill="#14100b" opacity=".28"/>
+  <circle cx="7.15" cy="7.2" r=".42" fill="#14100b" opacity=".22"/>
+  <circle cx="8.75" cy="7.2" r=".42" fill="#14100b" opacity=".18"/>
+  <rect x="6.5" y="10.15" width="10.6" height="1.15" rx=".35" fill="#14100b" opacity=".3"/>
+  <rect x="6.5" y="12.75" width="8.4" height="1.05" rx=".35" fill="#14100b" opacity=".2"/>
+  <rect x="6.5" y="15.25" width="9.3" height="1.05" rx=".35" fill="#14100b" opacity=".16"/>
+  <rect x="6.5" y="17.75" width="6.4" height="1.05" rx=".35" fill="#14100b" opacity=".12"/>
+  <rect x="17.55" y="13.85" width="11.35" height="11.7" rx="1.7" fill="#e0b04a"/>
+  <rect x="17.55" y="13.85" width="11.35" height="3.35" rx="1.7" fill="#c4922c"/>
+  <rect x="17.55" y="16.05" width="11.35" height="1.15" fill="#c4922c"/>
+  <rect x="20.05" y="12.75" width="1.25" height="3.35" rx=".4" fill="#f3ead8"/>
+  <rect x="25.15" y="12.75" width="1.25" height="3.35" rx=".4" fill="#f3ead8"/>
+  <path d="M20.05 21.2 22.4 23.45 26.85 17.7" stroke="#14100b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
